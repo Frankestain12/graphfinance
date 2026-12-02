@@ -31,20 +31,22 @@
   ! BNB: canli kripto yok (tum kaynaklar engelli)
    mirror: 12 varlik | canli: 64 varlik
 1.5/5 olay radari (GDELT)...
-  olay evt_iran: guncel isi alinamadi (HTTPError)
+  olay evt_iran: guncel isi alinamadi (ReadTimeout)
   olay evt_china: guncel isi alinamadi (ReadTimeout)
   olay evt_sanction: guncel isi alinamadi (ReadTimeout)
-  olay evt_tariff: guncel isi alinamadi (HTTPError)
-   olay radari: 6 tema (6 tam gecmis), 3623 gun, 143s
+  olay evt_tariff: guncel isi alinamadi (ReadTimeout)
+  olay evt_fed: guncel isi alinamadi (HTTPError)
+  olay evt_oil: guncel isi alinamadi (ReadTimeout)
+   olay radari: 6 tema (6 tam gecmis), 3623 gun, 161s
 1.7/5 haber akisi (Alpaca)...
-   haber akisi: 45 yeni baslik, onbellek 9154 varlik-gun
-   toplam 73 varlik, 246344 satir
+   haber akisi: 51 yeni baslik, onbellek 9156 varlik-gun
+   toplam 73 varlik, 246386 satir
 2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2026-12, sampiyon: ext)
 3/5 guncel tahminler...
 4/5 tahmin defteri...
-   bekci ASKI: ['AMZN', 'DAX', 'EWU', 'FTSE', 'HSI', 'JEPI', 'LIT', 'MCHI', 'SCHD', 'SPY', 'XAUUSD', 'XLC', 'XLF', 'XLP', 'XLRE', 'XLV', 'XLY', 'XU100']
+   bekci ASKI: ['AMZN', 'DAX', 'EWG', 'EWU', 'FTSE', 'HSI', 'JEPI', 'LIT', 'MCHI', 'SCHD', 'SPY', 'XAUUSD', 'XLC', 'XLF', 'XLP', 'XLRE', 'XLV', 'XLY', 'XU100']
    bekci SOGUMA: ['AKBNK', 'EREGL', 'ETH', 'GARAN', 'GEV', 'SISE', 'VRT']
-   defter: 5086 tahmin, 4754 cozuldu, gercek isabet 50.7%
+   defter: 5130 tahmin, 4798 cozuldu, gercek isabet 50.5%
 4.5/5 temettu radari...
    temettu radari: 18 varlik
 4.55/5 bilanco takvimi...
@@ -54,4 +56,4 @@
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 214s
+bitti — 236s
