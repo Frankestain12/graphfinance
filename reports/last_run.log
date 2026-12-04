@@ -37,9 +37,9 @@
   olay evt_tariff: guncel isi alinamadi (ReadTimeout)
   olay evt_fed: guncel isi alinamadi (ReadTimeout)
   olay evt_oil: guncel isi alinamadi (ReadTimeout)
-   olay radari: 6 tema (6 tam gecmis), 3624 gun, 159s
+   olay radari: 6 tema (6 tam gecmis), 3624 gun, 157s
 1.7/5 haber akisi (Alpaca)...
-   haber akisi: 72 yeni baslik, onbellek 9170 varlik-gun
+   haber akisi: 52 yeni baslik, onbellek 9170 varlik-gun
    toplam 73 varlik, 244646 satir
 2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2026-12, sampiyon: ext)
 3/5 guncel tahminler...
@@ -56,4 +56,4 @@
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 236s
+bitti — 217s
