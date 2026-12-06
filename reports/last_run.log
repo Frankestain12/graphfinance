@@ -31,19 +31,19 @@
   ! BNB: canli kripto yok (tum kaynaklar engelli)
    mirror: 12 varlik | canli: 64 varlik
 1.5/5 olay radari (GDELT)...
-  olay evt_china: guncel isi alinamadi (HTTPError)
-  olay evt_tariff: guncel isi alinamadi (ReadTimeout)
-  olay evt_fed: guncel isi alinamadi (HTTPError)
-   olay radari: 6 tema (6 tam gecmis), 3626 gun, 163s
+  olay evt_sanction: guncel isi alinamadi (HTTPError)
+  olay evt_tariff: guncel isi alinamadi (HTTPError)
+  olay evt_fed: guncel isi alinamadi (ReadTimeout)
+   olay radari: 6 tema (6 tam gecmis), 3626 gun, 152s
 1.7/5 haber akisi (Alpaca)...
    haber akisi: 39 yeni baslik, onbellek 9183 varlik-gun
-   toplam 73 varlik, 244715 satir
+   toplam 73 varlik, 244719 satir
 2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2026-12, sampiyon: ext)
 3/5 guncel tahminler...
 4/5 tahmin defteri...
    bekci ASKI: ['AMZN', 'DAX', 'EWG', 'EWU', 'FTSE', 'HSI', 'JEPI', 'LIT', 'MCHI', 'SCHD', 'SPY', 'XAUUSD', 'XLC', 'XLF', 'XLP', 'XLRE', 'XLV', 'XLY', 'XU100']
    bekci SOGUMA: ['BTC', 'ETH', 'NVDA', 'SOL', 'XRP']
-   defter: 5271 tahmin, 4933 cozuldu, gercek isabet 50.4%
+   defter: 5275 tahmin, 4937 cozuldu, gercek isabet 50.5%
 4.5/5 temettu radari...
    temettu radari: 18 varlik
 4.55/5 bilanco takvimi...
@@ -53,4 +53,4 @@
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 231s
+bitti — 224s
