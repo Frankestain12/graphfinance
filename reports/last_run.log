@@ -33,19 +33,17 @@
 1.5/5 olay radari (GDELT)...
   olay evt_iran: guncel isi alinamadi (ReadTimeout)
   olay evt_china: guncel isi alinamadi (ReadTimeout)
-  olay evt_sanction: guncel isi alinamadi (ReadTimeout)
   olay evt_tariff: guncel isi alinamadi (HTTPError)
-  olay evt_fed: guncel isi alinamadi (ReadTimeout)
-   olay radari: 6 tema (6 tam gecmis), 3631 gun, 162s
+   olay radari: 6 tema (6 tam gecmis), 3631 gun, 140s
 1.7/5 haber akisi (Alpaca)...
-   haber akisi: 61 yeni baslik, onbellek 9230 varlik-gun
-   toplam 73 varlik, 246525 satir
+   haber akisi: 49 yeni baslik, onbellek 9230 varlik-gun
+   toplam 73 varlik, 246535 satir
 2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2026-12, sampiyon: ext)
 3/5 guncel tahminler...
 4/5 tahmin defteri...
    bekci ASKI: ['AMZN', 'DAX', 'EWG', 'EWU', 'FTSE', 'JEPI', 'MCHI', 'SCHD', 'SPY', 'XAUUSD', 'XLC', 'XLP', 'XLRE', 'XLY', 'XU100']
    bekci SOGUMA: ['AKBNK', 'BTC', 'ETH', 'EWZ', 'MSFT', 'QQQ', 'SOL', 'XRP']
-   defter: 5549 tahmin, 5219 cozuldu, gercek isabet 51.5%
+   defter: 5559 tahmin, 5220 cozuldu, gercek isabet 51.5%
 4.5/5 temettu radari...
    temettu radari: 18 varlik
 4.55/5 bilanco takvimi...
@@ -55,4 +53,4 @@
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 230s
+bitti — 199s
