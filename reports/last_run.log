@@ -24,52 +24,35 @@
   O: stooq yok (ValueError), yahoo kullanildi
   XAUUSD: stooq yok, yahoo kullanildi
   USDTRY: stooq yok, yahoo kullanildi
-  BTC: coinbase kullanildi
-  ETH: coinbase kullanildi
-  SOL: coinbase kullanildi
-  XRP: coinbase kullanildi
-  ! BNB: canli kripto yok (tum kaynaklar engelli)
-   mirror: 12 varlik | canli: 64 varlik
+   mirror: 12 varlik | canli: 65 varlik
 1.5/5 olay radari (GDELT)...
-  olay evt_iran: guncel isi alinamadi (HTTPError)
-  olay evt_china: guncel isi alinamadi (HTTPError)
-  olay evt_tariff: guncel isi alinamadi (HTTPError)
-  olay evt_oil: guncel isi alinamadi (HTTPError)
-   olay radari: 6 tema (6 tam gecmis), 3631 gun, 125s
+  olay evt_iran: guncel isi alinamadi (ReadTimeout)
+  olay evt_china: guncel isi alinamadi (ReadTimeout)
+  olay evt_sanction: guncel isi alinamadi (ReadTimeout)
+  olay evt_tariff: guncel isi alinamadi (ReadTimeout)
+  olay evt_fed: guncel isi alinamadi (ReadTimeout)
+  olay evt_oil: guncel isi alinamadi (ReadTimeout)
+   olay radari: 6 tema (6 tam gecmis), 3631 gun, 170s
 1.7/5 haber akisi (Alpaca)...
-  haber AAPL: ConnectTimeout
-  haber MSFT: ConnectTimeout
-  haber NVDA: ConnectTimeout
-  haber GOOGL: ConnectTimeout
-  haber AMZN: ConnectTimeout
-  haber META: ConnectTimeout
-  haber TSLA: ConnectTimeout
-  haber AVGO: ConnectTimeout
-  haber SPY: ConnectTimeout
-  haber QQQ: ConnectTimeout
-  haber GEV: ConnectTimeout
-  haber ETN: ConnectTimeout
-  haber VRT: ConnectTimeout
-  haber HUBB: ConnectTimeout
-  haber PWR: ConnectTimeout
-  haber JEPI: ConnectTimeout
-  haber O: ConnectTimeout
-  haber SCHD: ConnectTimeout
-   haber akisi: 0 yeni baslik, onbellek 9239 varlik-gun
-   toplam 73 varlik, 246594 satir
-2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2026-12, sampiyon: ext)
+   haber akisi: 47 yeni baslik, onbellek 9240 varlik-gun
+   toplam 74 varlik, 249981 satir
+2/5 AYLIK dogrulama: sampiyon/rakip A/B testi...
+   base: ort.AUC=0.4930  isabet=0.5173  taban(hep-cogunluk)=0.5481  KENAR=-0.0307  guvenli-isabet=0.5310  yukari-payi=71%  (24 ozellik, hedef y)
+   ext: ort.AUC=0.5135  isabet=0.5243  taban(hep-cogunluk)=0.5481  KENAR=-0.0237  guvenli-isabet=0.5430  yukari-payi=69%  (54 ozellik, hedef y)
+   rel: ort.AUC=0.5106  isabet=0.5156  taban(hep-cogunluk)=0.5001  KENAR=+0.0155  guvenli-isabet=0.5300  yukari-payi=49%  (54 ozellik, hedef y_rel)
+   SAMPIYON: ext   |   goreli secici: pasif (kenar +0.015, AUC 0.511)
 3/5 guncel tahminler...
 4/5 tahmin defteri...
    bekci ASKI: ['AMZN', 'DAX', 'EWU', 'FTSE', 'JEPI', 'MCHI', 'SPY', 'XAUUSD', 'XLC', 'XLP', 'XLRE', 'XU100']
    bekci SOGUMA: ['AKBNK', 'EWZ', 'MSFT', 'QQQ']
-   defter: 5609 tahmin, 5279 cozuldu, gercek isabet 51.8%
+   defter: 5614 tahmin, 5284 cozuldu, gercek isabet 51.8%
 4.5/5 temettu radari...
    temettu radari: 18 varlik
 4.55/5 bilanco takvimi...
    bilancoya yakin (4 gun): []
 4.6/5 paper trading...
-   ! paper hata: ConnectTimeout HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by Co
+   paper: hesap $100,870 | 0 pozisyon | 0 emir
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 1064s
+bitti — 437s
