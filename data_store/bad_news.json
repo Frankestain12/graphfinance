@@ -1,1 +1,1 @@
-{"asof": "2026-12-13T10:13:10.572871+00:00", "bad_news": [], "symbols": {"AAPL": {"cnt": 1, "sent": 0.0}, "AVGO": {"cnt": 1, "sent": 0.0}, "GEV": {"cnt": 1, "sent": 0.0}, "NVDA": {"cnt": 1, "sent": -0.5}, "TSLA": {"cnt": 2, "sent": 0.0}}}
+{"asof": "2026-12-14T02:08:55.336637+00:00", "bad_news": [], "symbols": {"AAPL": {"cnt": 3, "sent": 0.167}, "META": {"cnt": 2, "sent": 0.0}, "TSLA": {"cnt": 2, "sent": 0.0}}}
