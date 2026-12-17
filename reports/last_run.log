@@ -33,24 +33,30 @@
 1.5/5 olay radari (GDELT)...
   olay evt_iran: guncel isi alinamadi (ReadTimeout)
   olay evt_china: guncel isi alinamadi (ReadTimeout)
-  olay evt_fed: guncel isi alinamadi (ReadTimeout)
-   olay radari: 6 tema (6 tam gecmis), 3637 gun, 158s
+  olay evt_sanction: guncel isi alinamadi (HTTPError)
+  olay evt_tariff: guncel isi alinamadi (HTTPError)
+  olay evt_oil: guncel isi alinamadi (HTTPError)
+   olay radari: 6 tema (6 tam gecmis), 3637 gun, 171s
 1.7/5 haber akisi (Alpaca)...
-   haber akisi: 65 yeni baslik, onbellek 9278 varlik-gun
-   toplam 73 varlik, 246575 satir
+   haber akisi: 63 yeni baslik, onbellek 9283 varlik-gun
+   toplam 73 varlik, 246617 satir
 2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2026-12, sampiyon: ext)
 3/5 guncel tahminler...
 4/5 tahmin defteri...
-   bekci ASKI: ['AUDUSD', 'BIMAS', 'DAX', 'EWU', 'FTSE', 'JEPI', 'MCHI', 'SPY', 'XLC', 'XLP', 'XLRE', 'XU100']
-   bekci SOGUMA: ['AAPL', 'BTC', 'ETH', 'EWJ', 'MSFT', 'NVDA', 'SCHD', 'SOL', 'TUPRS', 'XLE', 'XLF', 'XLI', 'XLU', 'XLV', 'XRP']
-   defter: 5836 tahmin, 5505 cozuldu, gercek isabet 52.4%
+   bekci ASKI: ['AUDUSD', 'BIMAS', 'DAX', 'EWU', 'FTSE', 'JEPI', 'MCHI', 'XLC', 'XLP', 'XLRE', 'XU100']
+   bekci SOGUMA: ['AAPL', 'BTC', 'ETH', 'EWJ', 'MSFT', 'NVDA', 'SCHD', 'SOL', 'SPY', 'TUPRS', 'XLE', 'XLF', 'XLI', 'XLU', 'XLV', 'XRP']
+   defter: 5880 tahmin, 5549 cozuldu, gercek isabet 52.5%
 4.5/5 temettu radari...
    temettu radari: 18 varlik
 4.55/5 bilanco takvimi...
-   bilancoya yakin (4 gun): []
+  bilanco 2026-12-17: ReadTimeout
+  bilanco 2026-12-18: ReadTimeout
+  bilanco 2026-12-19: ReadTimeout
+  bilanco 2026-12-20: ReadTimeout
+  bilanco 2026-12-21: ReadTimeout
 4.6/5 paper trading...
    paper: hesap $100,870 | 0 pozisyon | 0 emir
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 269s
+bitti — 387s
