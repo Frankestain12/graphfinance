@@ -5954,3 +5954,4 @@ made_on,asset,aclass,close,p_up,direction,horizon_td,resolved,resolve_date,reali
 2026-12-20,SOL,crypto,59.68,0.38260073170330283,down,5,0,,,,0.0,month:-|vol21:-|hi52_dist:-,0.47323114278304257
 2026-12-20,ETH,crypto,1550.81,0.3620209229046618,down,5,0,,,,0.0,vol21:-|month:-|r5:-,0.4574539287556826
 2026-12-20,BNB,crypto,450.9,0.36697856902298726,down,5,0,,,,0.0,month:-|vol21:-|hi52_dist:-,0.4582584882201686
+2026-12-20,USDTRY,fx,51.39550018310547,0.8259663435902928,up,5,0,,,,1.0,rsi14:+|vol21:+|hi52_dist:+,0.6332854342490787
