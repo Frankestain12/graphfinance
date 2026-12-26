@@ -6240,3 +6240,4 @@ made_on,asset,aclass,close,p_up,direction,horizon_td,resolved,resolve_date,reali
 2026-12-26,XRP,crypto,0.8158,0.47590136362288643,down,5,0,,,,0.0,evt_iran:-|vix_chg5:+|month:-,0.5312494750227472
 2026-12-26,BTC,crypto,49779.84,0.47318015457017265,down,5,0,,,,0.0,evt_iran:-|vix_chg5:+|vix_z:+,0.49601024083709616
 2026-12-26,SOL,crypto,61.2,0.4618240543583716,down,5,0,,,,0.0,evt_iran:-|vix_chg5:+|vix_z:+,0.5132465821480797
+2026-12-26,USDTRY,fx,51.609798431396484,0.793336954198256,up,5,0,,,,1.0,rsi14:+|vol21:+|trendiness:+,0.6588766482902377
