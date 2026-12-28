@@ -101,10 +101,10 @@ svg { width:100%; height:auto; display:block }
   <div class="card tile"><div class="tl">Out-of-sample tahmin</div><div class="tv">148,969</div><div class="td">2019-01-01 → 2026-12-13, 74 varlık</div></div>
   <div class="card tile"><div class="tl">Yüksek güvenli çağrı isabeti</div><div class="tv">54,3%</div><div class="td">78,294 çağrı (güven &gt; %55)</div></div>
   <div class="card tile"><div class="tl">Kanıtlanmış kenarlı varlık</div><div class="tv">11 / 74</div><div class="td">USD/TRY &amp; USD/CNY &amp; Lityum ETF (LIT)</div></div>
-  <div class="card tile"><div class="tl">Canlı defter isabeti</div><div class="tv">52,5%</div><div class="td">5919 çözülmüş tahmin · "hep yukarı" deseydik 45,9% → gerçek kenar <b style="color:var(--good-text)">+6,7%</b></div></div>
+  <div class="card tile"><div class="tl">Canlı defter isabeti</div><div class="tv">52,5%</div><div class="td">5932 çözülmüş tahmin · "hep yukarı" deseydik 45,9% → gerçek kenar <b style="color:var(--good-text)">+6,7%</b></div></div>
 </div>
 
-<div class="card" style="margin-bottom:18px"><h2>Bugünün yorumu</h2><div class="road" style="margin-top:6px">Piyasa rejimi sakin: korku endeksi VIX, son bir yılın en düşük %5 diliminde. Günün öne çıkan sinyali: USD/TRY yukarı (76,8% güven) — modeli iten etkenler: RSI (aşırı alım/satım) ↑ · 21 günlük oynaklık ↑ · 52 haftalık zirveye uzaklık ↑. Günün öne çıkan sinyali: USD/CNY aşağı (56,0% güven) — modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · BTC aylık momentumu ↓ · 21 günlük oynaklık ↑. Sıkışma tespiti: Ham Petrol (WTI), DAX 40, Gümüş ETF (SLV), Eaton — oynaklık 3 aylık ortalamanın çok altında; istatistiksel olarak yakında sert hareket olasılığı artar (yönünü söylemez).</div></div>
+<div class="card" style="margin-bottom:18px"><h2>Bugünün yorumu</h2><div class="road" style="margin-top:6px">Piyasa rejimi sakin: korku endeksi VIX, son bir yılın en düşük %5 diliminde. Günün öne çıkan sinyali: USD/TRY yukarı (75,8% güven) — modeli iten etkenler: RSI (aşırı alım/satım) ↑ · 21 günlük oynaklık ↑ · trend/ortalamaya-dönüş rejimi ↑. Günün öne çıkan sinyali: USD/CNY aşağı (56,0% güven) — modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · BTC aylık momentumu ↓ · 21 günlük oynaklık ↑. Sıkışma tespiti: Ham Petrol (WTI), Tüketim ETF (XLY), Altın ETF (GLD), Çin ETF (MCHI) — oynaklık 3 aylık ortalamanın çok altında; istatistiksel olarak yakında sert hareket olasılığı artar (yönünü söylemez).</div></div>
 <div class="card" style="margin-bottom:18px">
   <h2>Modelin gerçek kenarı <span style="font-weight:400;color:var(--muted);font-size:12px">(aylık A/B, out-of-sample 2019→)</span></h2>
   <div class="sub" style="margin:4px 0 8px">18 günlük otopsinin dersi: isabet tek başına yanıltır, çünkü model çoğunlukla "yukarı" der ve piyasa çoğu hafta yükselir. Asıl ölçü: <b>isabet − "hep çoğunluk sınıfı" tabanı</b>. Göreli hedef modelde taban %50'dir; o model her gün varlıkların yarısını seçmek zorundadır.</div>
@@ -140,11 +140,11 @@ svg { width:100%; height:auto; display:block }
     <thead><tr><th>Varlık</th><th>Yön</th><th>Güven</th><th>Göreli</th><th>Son fiyat</th><th>Beklenen aralık (5g)</th><th>Model sicili</th><th>Veri tarihi</th></tr></thead>
     <tbody><tr>
 <td><span class="aname">USD/TRY</span> <span class="acls">Döviz</span></td>
-<td><span class="dir up" data-tip="Modeli iten etkenler: RSI (aşırı alım/satım) ↑ · 21 günlük oynaklık ↑ · 52 haftalık zirveye uzaklık ↑">▲ YUKARI</span></td>
-<td class="num"><strong>76,8%</strong> <span class="chip proven" data-tip="Güven ≥ %65 ve kanıtlı kenar: paper alım eşiğini geçer">GÜÇLÜ</span></td>
+<td><span class="dir up" data-tip="Modeli iten etkenler: RSI (aşırı alım/satım) ↑ · 21 günlük oynaklık ↑ · trend/ortalamaya-dönüş rejimi ↑">▲ YUKARI</span></td>
+<td class="num"><strong>75,8%</strong> <span class="chip proven" data-tip="Güven ≥ %65 ve kanıtlı kenar: paper alım eşiğini geçer">GÜÇLÜ</span></td>
 <td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">63,6%</span></td>
-<td class="num">51,62</td>
-<td class="num muted2">51,42 – 51,83</td>
+<td class="num">51,65</td>
+<td class="num muted2">51,45 – 51,85</td>
 <td><span class="chip proven" data-tip="Out-of-sample: AUC 0,676, isabet 71,2% (taban 76,6%)">Kanıtlanmış kenar</span></td>
 <td class="num muted2">28.12.2026 </td>
 </tr><tr>
@@ -166,6 +166,15 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,513, isabet 51,7% (taban 53,9%)">Zayıf sinyal</span></td>
 <td class="num muted2">22.12.2026 </td>
 </tr><tr>
+<td><span class="aname">Akbank</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · ay (mevsimsellik) ↓ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>57,8%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">49,7%</span></td>
+<td class="num">₺58,50</td>
+<td class="num muted2">₺55,77 – ₺61,36</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,519, isabet 52,2% (taban 53,7%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
 <td><span class="aname">USD/JPY</span> <span class="acls">Döviz</span></td>
 <td><span class="dir dn mut" data-tip="Modeli iten etkenler: BTC aylık momentumu ↓ · yaptırım haber ısısı ↓ · İran/Orta Doğu haber ısısı ↓">▼ AŞAĞI</span></td>
 <td class="num"><strong>57,6%</strong></td>
@@ -174,15 +183,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">160,37 – 162,98</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,510, isabet 54,1% (taban 57,5%)">Kenar yok</span></td>
 <td class="num muted2">18.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 10 gün geride — canlı veri hattı kurulunca güncellenecek">10 gün eski</span></td>
-</tr><tr>
-<td><span class="aname">DAX 40</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: BTC aylık momentumu ↓ · altın-borsa makası ↓ · petrol ivmesi ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>56,6%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,4%</span></td>
-<td class="num">26.306</td>
-<td class="num muted2">25.546 – 27.088</td>
-<td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
-<td class="num muted2">23.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Nasdaq 100 ETF</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: S&P 500 ile korelasyon ↑ · petrol ivmesi ↓ · VIX 5 günlük değişim ↑">▲ YUKARI</span></td>
@@ -229,14 +229,14 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,517, isabet 51,5% (taban 50,3%)">Zayıf sinyal</span></td>
 <td class="num muted2">22.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Akbank</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · ay (mevsimsellik) ↓ · VIX 5 günlük değişim ↑">▼ AŞAĞI</span></td>
-<td class="num"><strong>55,5%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">50,2%</span></td>
-<td class="num">₺59,05</td>
-<td class="num muted2">₺56,29 – ₺61,95</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,519, isabet 52,2% (taban 53,7%)">Zayıf sinyal</span></td>
-<td class="num muted2">25.12.2026 </td>
+<td><span class="aname">Koç Holding</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · dolar/TL ivmesi ↓ · ay (mevsimsellik) ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>55,3%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">53,5%</span></td>
+<td class="num">₺179,30</td>
+<td class="num muted2">₺173,11 – ₺185,71</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,520, isabet 52,9% (taban 55,6%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
 </tr><tr>
 <td><span class="aname">USD/CHF</span> <span class="acls">Döviz</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · BTC aylık momentumu ↓ · yaptırım haber ısısı ↓">▼ AŞAĞI</span></td>
@@ -246,6 +246,24 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">0,8563 – 0,8805</td>
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,524, isabet 51,3% (taban 50,5%)">Zayıf sinyal</span></td>
 <td class="num muted2">18.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 10 gün geride — canlı veri hattı kurulunca güncellenecek">10 gün eski</span></td>
+</tr><tr>
+<td><span class="aname">Ereğli Demir Çelik</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · ay (mevsimsellik) ↓ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>54,9%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,8%</span></td>
+<td class="num">₺31,06</td>
+<td class="num muted2">₺28,92 – ₺33,36</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,513, isabet 52,3% (taban 55,0%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
+<td><span class="aname">Tüpraş</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>54,9%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">49,8%</span></td>
+<td class="num">₺353,00</td>
+<td class="num muted2">₺325,49 – ₺382,84</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,512, isabet 51,2% (taban 53,3%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Aylık Gelir ETF (JEPI)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: S&P 500 ile korelasyon ↑ · VIX 5 günlük değişim ↑ · petrol ivmesi ↓">▲ YUKARI</span></td>
@@ -265,23 +283,14 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip proven" data-tip="Out-of-sample: AUC 0,534, isabet 53,3% (taban 53,9%)">Kanıtlanmış kenar</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Bitcoin</span> <span class="acls">Kripto</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · 52 haftalık zirveye uzaklık ↓ · BTC aylık momentumu ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>54,1%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">50,6%</span></td>
-<td class="num">$49.143</td>
-<td class="num muted2">$44.693 – $54.036</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,510, isabet 51,7% (taban 52,9%)">Zayıf sinyal</span></td>
+<td><span class="aname">BİM</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn mut" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>53,5%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,6%</span></td>
+<td class="num">₺391,25</td>
+<td class="num muted2">₺373,58 – ₺409,76</td>
+<td><span class="chip none" data-tip="Out-of-sample: AUC 0,502, isabet 53,2% (taban 56,8%)">Kenar yok</span></td>
 <td class="num muted2">28.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Tüpraş</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>54,0%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">51,0%</span></td>
-<td class="num">₺345,25</td>
-<td class="num muted2">₺318,38 – ₺374,38</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,512, isabet 51,2% (taban 53,3%)">Zayıf sinyal</span></td>
-<td class="num muted2">25.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Sanayi ETF (XLI)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓ · petrol ivmesi ↓">▲ YUKARI</span></td>
@@ -292,22 +301,13 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,510, isabet 52,9% (taban 56,5%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Solana</span> <span class="acls">Kripto</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · BTC aylık momentumu ↓ · 52 haftalık zirveye uzaklık ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>53,1%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">51,1%</span></td>
-<td class="num">$59,68</td>
-<td class="num muted2">$54,87 – $64,92</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,512, isabet 50,1% (taban 51,2%)">Zayıf sinyal</span></td>
-<td class="num muted2">28.12.2026 </td>
-</tr><tr>
-<td><span class="aname">XRP</span> <span class="acls">Kripto</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓ · BTC aylık momentumu ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>53,1%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">51,8%</span></td>
-<td class="num">$0,7872</td>
-<td class="num muted2">$0,7299 – $0,8490</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,528, isabet 51,4% (taban 53,3%)">Zayıf sinyal</span></td>
+<td><span class="aname">Bitcoin</span> <span class="acls">Kripto</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · 52 haftalık zirveye uzaklık ↓ · ay (mevsimsellik) ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>53,5%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">47,5%</span></td>
+<td class="num">$48.194</td>
+<td class="num muted2">$43.782 – $53.051</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,510, isabet 51,7% (taban 52,9%)">Zayıf sinyal</span></td>
 <td class="num muted2">28.12.2026 </td>
 </tr><tr>
 <td><span class="aname">FTSE 100</span> <span class="acls">Hisse</span></td>
@@ -337,6 +337,15 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip proven" data-tip="Out-of-sample: AUC 0,537, isabet 53,4% (taban 54,6%)">Kanıtlanmış kenar</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
+<td><span class="aname">Solana</span> <span class="acls">Kripto</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓ · Çin ambargo haber ısısı ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>53,0%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">50,1%</span></td>
+<td class="num">$58,61</td>
+<td class="num muted2">$53,83 – $63,81</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,512, isabet 50,1% (taban 51,2%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
 <td><span class="aname">Teknoloji ETF (XLK)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: S&P 500 ile korelasyon ↑ · ay (mevsimsellik) ↓ · petrol ivmesi ↓">▲ YUKARI</span></td>
 <td class="num"><strong>52,9%</strong></td>
@@ -345,15 +354,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">$156,58 – $179,31</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,488, isabet 53,7% (taban 59,2%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Koç Holding</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>52,9%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">51,4%</span></td>
-<td class="num">₺179,80</td>
-<td class="num muted2">₺173,19 – ₺186,66</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,520, isabet 52,9% (taban 55,6%)">Zayıf sinyal</span></td>
-<td class="num muted2">25.12.2026 </td>
 </tr><tr>
 <td><span class="aname">GBP/USD</span> <span class="acls">Döviz</span></td>
 <td><span class="dir dn mut" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · yaptırım haber ısısı ↓ · BTC aylık momentumu ↓">▼ AŞAĞI</span></td>
@@ -364,14 +364,14 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,475, isabet 48,5% (taban 50,4%)">Kenar yok</span></td>
 <td class="num muted2">18.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 10 gün geride — canlı veri hattı kurulunca güncellenecek">10 gün eski</span></td>
 </tr><tr>
-<td><span class="aname">BİM</span> <span class="acls">Hisse</span></td>
+<td><span class="aname">Garanti BBVA</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
 <td class="num"><strong>52,8%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,5%</span></td>
-<td class="num">₺393,00</td>
-<td class="num muted2">₺374,25 – ₺412,68</td>
-<td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
-<td class="num muted2">25.12.2026 </td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,8%</span></td>
+<td class="num">₺138,80</td>
+<td class="num muted2">₺134,60 – ₺143,13</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,517, isabet 53,1% (taban 55,3%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Tarım ETF (DBA)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: Çin ambargo haber ısısı ↓ · dolar/TL ivmesi ↓ · petrol ivmesi ↓">▼ AŞAĞI</span></td>
@@ -391,6 +391,33 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
+<td><span class="aname">Aselsan</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>52,8%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">54,5%</span></td>
+<td class="num">₺367,50</td>
+<td class="num muted2">₺349,55 – ₺386,37</td>
+<td><span class="chip proven" data-tip="Out-of-sample: AUC 0,533, isabet 53,9% (taban 57,5%)">Kanıtlanmış kenar</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
+<td><span class="aname">Şişecam</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · ay (mevsimsellik) ↓ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>52,7%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">52,2%</span></td>
+<td class="num">₺31,12</td>
+<td class="num muted2">₺29,39 – ₺32,95</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,523, isabet 52,0% (taban 52,3%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
+<td><span class="aname">Ethereum</span> <span class="acls">Kripto</span></td>
+<td><span class="dir dn mut" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · 52 haftalık zirveye uzaklık ↓ · ay (mevsimsellik) ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>52,7%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">51,9%</span></td>
+<td class="num">$1.532</td>
+<td class="num muted2">$1.398 – $1.679</td>
+<td><span class="chip none" data-tip="Out-of-sample: AUC 0,498, isabet 49,4% (taban 52,2%)">Kenar yok</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
 <td><span class="aname">Finans ETF (XLF)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn mut" data-tip="Modeli iten etkenler: Çin ambargo haber ısısı ↓ · petrol ivmesi ↓ · VIX 5 günlük değişim ↑">▼ AŞAĞI</span></td>
 <td class="num"><strong>52,6%</strong></td>
@@ -399,15 +426,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">$54,38 – $57,87</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,502, isabet 52,4% (taban 57,1%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Nikkei 225</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>52,4%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,3%</span></td>
-<td class="num">60.245</td>
-<td class="num muted2">57.417 – 63.212</td>
-<td><span class="chip proven" data-tip="Out-of-sample: AUC 0,531, isabet 54,4% (taban 56,3%)">Kanıtlanmış kenar</span></td>
-<td class="num muted2">25.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Hammadde ETF (XLB)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓ · petrol ivmesi ↓">▼ AŞAĞI</span></td>
@@ -427,6 +445,24 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,478, isabet 50,8% (taban 56,6%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
+<td><span class="aname">DAX 40</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: petrol ivmesi ↓ · S&P 500 ile korelasyon ↓ · BTC aylık momentumu ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>52,2%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,1%</span></td>
+<td class="num">26.326</td>
+<td class="num muted2">25.609 – 27.063</td>
+<td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
+<td><span class="aname">Türk Hava Yolları</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · dolar/TL ivmesi ↓ · VIX 5 günlük değişim ↑">▼ AŞAĞI</span></td>
+<td class="num"><strong>52,2%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">53,3%</span></td>
+<td class="num">₺334,75</td>
+<td class="num muted2">₺317,42 – ₺353,02</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,529, isabet 53,4% (taban 54,1%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
 <td><span class="aname">Eaton</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn mut" data-tip="Modeli iten etkenler: ay (mevsimsellik) ↓ · Çin ambargo haber ısısı ↓ · VIX 5 günlük değişim ↑">▼ AŞAĞI</span></td>
 <td class="num"><strong>52,1%</strong></td>
@@ -436,24 +472,6 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,493, isabet 51,9% (taban 57,2%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Aselsan</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>52,1%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">54,5%</span></td>
-<td class="num">₺364,25</td>
-<td class="num muted2">₺343,63 – ₺386,11</td>
-<td><span class="chip proven" data-tip="Out-of-sample: AUC 0,533, isabet 53,9% (taban 57,5%)">Kanıtlanmış kenar</span></td>
-<td class="num muted2">25.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Ereğli Demir Çelik</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>52,1%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">49,1%</span></td>
-<td class="num">₺31,22</td>
-<td class="num muted2">₺28,99 – ₺33,62</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,513, isabet 52,3% (taban 55,0%)">Zayıf sinyal</span></td>
-<td class="num muted2">25.12.2026 </td>
-</tr><tr>
 <td><span class="aname">Brezilya ETF (EWZ)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn mut" data-tip="Modeli iten etkenler: Çin ambargo haber ısısı ↓ · kuyruk riski (basıklık) ↑ · ay (mevsimsellik) ↓">▼ AŞAĞI</span></td>
 <td class="num"><strong>52,0%</strong></td>
@@ -462,6 +480,24 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">$28,02 – $32,81</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,506, isabet 50,6% (taban 51,0%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
+</tr><tr>
+<td><span class="aname">Altın (ons)</span> <span class="acls">Emtia</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓ · BTC aylık momentumu ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>52,0%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">52,1%</span></td>
+<td class="num">$3.612</td>
+<td class="num muted2">$3.462 – $3.769</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,511, isabet 54,1% (taban 57,7%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
+<td><span class="aname">Nikkei 225</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>51,9%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">50,1%</span></td>
+<td class="num">59.947</td>
+<td class="num muted2">57.214 – 62.811</td>
+<td><span class="chip proven" data-tip="Out-of-sample: AUC 0,531, isabet 54,4% (taban 56,3%)">Kanıtlanmış kenar</span></td>
+<td class="num muted2">28.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Şebeke ETF (GRID)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: Çin ambargo haber ısısı ↓ · petrol ivmesi ↓ · VIX 5 günlük değişim ↑">▲ YUKARI</span></td>
@@ -499,15 +535,6 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Şişecam</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · ay (mevsimsellik) ↓ · VIX 5 günlük değişim ↑">▼ AŞAĞI</span></td>
-<td class="num"><strong>51,8%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">52,1%</span></td>
-<td class="num">₺31,34</td>
-<td class="num muted2">₺29,56 – ₺33,23</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,523, isabet 52,0% (taban 52,3%)">Zayıf sinyal</span></td>
-<td class="num muted2">25.12.2026 </td>
-</tr><tr>
 <td><span class="aname">GE Vernova</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓ · petrol ivmesi ↓">▼ AŞAĞI</span></td>
 <td class="num"><strong>51,8%</strong></td>
@@ -516,24 +543,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">$726,28 – $911,73</td>
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,520, isabet 52,0% (taban 57,2%)">Zayıf sinyal</span></td>
 <td class="num muted2">24.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Ethereum</span> <span class="acls">Kripto</span></td>
-<td><span class="dir dn mut" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · BTC aylık momentumu ↓ · ay (mevsimsellik) ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>51,5%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">52,2%</span></td>
-<td class="num">$1.576</td>
-<td class="num muted2">$1.441 – $1.724</td>
-<td><span class="chip none" data-tip="Out-of-sample: AUC 0,498, isabet 49,4% (taban 52,2%)">Kenar yok</span></td>
-<td class="num muted2">28.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Garanti BBVA</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>51,5%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">49,4%</span></td>
-<td class="num">₺139,70</td>
-<td class="num muted2">₺135,33 – ₺144,22</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,517, isabet 53,1% (taban 55,3%)">Zayıf sinyal</span></td>
-<td class="num muted2">25.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Amazon</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓ · petrol ivmesi ↓">▲ YUKARI</span></td>
@@ -562,6 +571,15 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,492, isabet 52,4% (taban 57,2%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
+<td><span class="aname">BIST 100</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td class="num"><strong>51,3%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">51,8%</span></td>
+<td class="num">11.119</td>
+<td class="num muted2">10.753 – 11.498</td>
+<td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
 <td><span class="aname">Altın ETF (GLD)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn mut" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓ · petrol ivmesi ↓">▼ AŞAĞI</span></td>
 <td class="num"><strong>51,3%</strong></td>
@@ -580,14 +598,14 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip proven" data-tip="Out-of-sample: AUC 0,533, isabet 53,1% (taban 53,9%)">Kanıtlanmış kenar</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Türk Hava Yolları</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
+<td><span class="aname">Hang Seng</span> <span class="acls">Hisse</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: Çin ambargo haber ısısı ↓ · VIX 5 günlük değişim ↑ · BTC aylık momentumu ↓">▼ AŞAĞI</span></td>
 <td class="num"><strong>51,2%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">54,4%</span></td>
-<td class="num">₺337,25</td>
-<td class="num muted2">₺319,82 – ₺355,63</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,529, isabet 53,4% (taban 54,1%)">Zayıf sinyal</span></td>
-<td class="num muted2">25.12.2026 </td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,1%</span></td>
+<td class="num">22.384</td>
+<td class="num muted2">21.797 – 22.986</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,519, isabet 50,7% (taban 50,6%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Broadcom</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓ · dolar/TL ivmesi ↓">▲ YUKARI</span></td>
@@ -670,6 +688,15 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
+<td><span class="aname">XRP</span> <span class="acls">Kripto</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓ · VIX korku endeksi (z) ↑">▼ AŞAĞI</span></td>
+<td class="num"><strong>50,6%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">48,6%</span></td>
+<td class="num">$0,7650</td>
+<td class="num muted2">$0,7076 – $0,8270</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,528, isabet 51,4% (taban 53,3%)">Zayıf sinyal</span></td>
+<td class="num muted2">28.12.2026 </td>
+</tr><tr>
 <td><span class="aname">Hubbell</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · petrol ivmesi ↓ · Çin ambargo haber ısısı ↓">▼ AŞAĞI</span></td>
 <td class="num"><strong>50,6%</strong></td>
@@ -677,15 +704,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num">$444,82</td>
 <td class="num muted2">$417,99 – $473,38</td>
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,523, isabet 52,4% (taban 56,2%)">Zayıf sinyal</span></td>
-<td class="num muted2">24.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Hang Seng</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: Çin ambargo haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>50,5%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">47,6%</span></td>
-<td class="num">22.697</td>
-<td class="num muted2">22.120 – 23.289</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,519, isabet 50,7% (taban 50,6%)">Zayıf sinyal</span></td>
 <td class="num muted2">24.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Tüketim ETF (XLY)</span> <span class="acls">Hisse</span></td>
@@ -714,15 +732,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">$58,30 – $61,61</td>
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,520, isabet 51,9% (taban 53,6%)">Zayıf sinyal</span></td>
 <td class="num muted2">24.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Altın (ons)</span> <span class="acls">Emtia</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · ay (mevsimsellik) ↓ · Çin ambargo haber ısısı ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>50,4%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">51,6%</span></td>
-<td class="num">$3.641</td>
-<td class="num muted2">$3.492 – $3.797</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,511, isabet 54,1% (taban 57,7%)">Zayıf sinyal</span></td>
-<td class="num muted2">27.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Gayrimenkul ETF (XLRE)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓ · dolar/TL ivmesi ↓">▲ YUKARI</span></td>
@@ -768,15 +777,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">$42,43 – $44,98</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,506, isabet 51,7% (taban 55,6%)">Kenar yok</span></td>
 <td class="num muted2">24.12.2026 </td>
-</tr><tr>
-<td><span class="aname">BIST 100</span> <span class="acls">Hisse</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: İran/Orta Doğu haber ısısı ↓ · VIX 5 günlük değişim ↑ · Çin ambargo haber ısısı ↓">▼ AŞAĞI</span></td>
-<td class="num"><strong>50,1%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">53,9%</span></td>
-<td class="num">11.074</td>
-<td class="num muted2">10.683 – 11.478</td>
-<td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
-<td class="num muted2">25.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Apple</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: Çin ambargo haber ısısı ↓ · VIX 5 günlük değişim ↑ · dolar/TL ivmesi ↓">▲ YUKARI</span></td>
@@ -832,9 +832,9 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">2026-11-30</td>
 </tr><tr>
 <td><span class="aname">Tüpraş</span></td>
-<td class="num"><strong>5,0%</strong></td>
+<td class="num"><strong>4,9%</strong></td>
 <td>Yıllık</td>
-<td class="num">413 ₺</td>
+<td class="num">404 ₺</td>
 <td class="num muted2">2026-09-30</td>
 </tr><tr>
 <td><span class="aname">Koç Holding</span></td>
@@ -846,13 +846,13 @@ svg { width:100%; height:auto; display:block }
 <td><span class="aname">Garanti BBVA</span></td>
 <td class="num"><strong>3,8%</strong></td>
 <td>Yıllık</td>
-<td class="num">314 ₺</td>
+<td class="num">316 ₺</td>
 <td class="num muted2">2026-04-07</td>
 </tr><tr>
 <td><span class="aname">Akbank</span></td>
-<td class="num"><strong>3,7%</strong></td>
+<td class="num"><strong>3,8%</strong></td>
 <td>Yıllık</td>
-<td class="num">311 ₺</td>
+<td class="num">314 ₺</td>
 <td class="num muted2">2026-03-26</td>
 </tr><tr>
 <td><span class="aname">Temettü ETF (SCHD)</span></td>
@@ -864,19 +864,19 @@ svg { width:100%; height:auto; display:block }
 <td><span class="aname">Şişecam</span></td>
 <td class="num"><strong>1,9%</strong></td>
 <td>Yıllık</td>
-<td class="num">156 ₺</td>
+<td class="num">157 ₺</td>
 <td class="num muted2">2026-06-01</td>
 </tr><tr>
 <td><span class="aname">BİM</span></td>
 <td class="num"><strong>1,8%</strong></td>
 <td>3 Aylık</td>
-<td class="num">148 ₺</td>
+<td class="num">149 ₺</td>
 <td class="num muted2">2026-12-16</td>
 </tr><tr>
 <td><span class="aname">Ereğli Demir Çelik</span></td>
 <td class="num"><strong>1,8%</strong></td>
 <td>Yıllık</td>
-<td class="num">147 ₺</td>
+<td class="num">148 ₺</td>
 <td class="num muted2">2026-06-03</td>
 </tr><tr>
 <td><span class="aname">Eaton</span></td>
@@ -897,7 +897,7 @@ svg { width:100%; height:auto; display:block }
 <div class="card" style="margin-bottom:18px">
   <h2>Haber akışı <span style="font-weight:400;color:var(--muted);font-size:12px">(son 24 saat · Alpaca/Benzinga · sembol bazlı)</span></h2>
   <div class="sub" style="margin-bottom:6px">Duygu skoru finans sözlüğüyle hesaplanır (hafif model; FinBERT v9 adayı). Haber yoğunluğu ve duygusu modele özellik olarak da girer — A/B karar verir. Belirgin olumsuz akışta o gün alım yapılmaz.</div>
-  <div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Tesla</span> <span class="muted2">1 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://mashable.com/article/tesla-boring-company-electric-van/?europe=true&utm_source=feedly&utm_medium=webfeeds" target="_blank" rel="noopener" style="color:inherit">Tesla to Develop 12-Seater Electric Van for Boring Company Tunnel</a></div></div>
+  <div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Amazon</span> <span class="muted2">2 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon" target="_blank" rel="noopener" style="color:inherit">Amazon AI Medical Assistant Security Vulnerability Reported</a></div><div class="sub" style="margin-top:3px">• <a href="https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d" target="_blank" rel="noopener" style="color:inherit">Amazon Integrates AI Shopping Assistants on Platform</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Nvidia</span> <span class="muted2">1 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://www.marketscreener.com/news/nvidia-reorganizes-engineering-group-responsible-for-testing-ai-chips-ce7959dbde8af323" target="_blank" rel="noopener" style="color:inherit">NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Tesla</span> <span class="muted2">1 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://mashable.com/article/tesla-boring-company-electric-van/?europe=true&utm_source=feedly&utm_medium=webfeeds" target="_blank" rel="noopener" style="color:inherit">Tesla to Develop 12-Seater Electric Van for Boring Company Tunnel</a></div></div>
 </div>
 
 <div class="grid2"><div class="card">
