@@ -33,12 +33,11 @@
 1.5/5 olay radari (GDELT)...
   olay evt_iran: guncel isi alinamadi (ReadTimeout)
   olay evt_china: guncel isi alinamadi (ReadTimeout)
-  olay evt_sanction: guncel isi alinamadi (HTTPError)
-  olay evt_tariff: guncel isi alinamadi (HTTPError)
+  olay evt_fed: guncel isi alinamadi (HTTPError)
   olay evt_oil: guncel isi alinamadi (HTTPError)
-   olay radari: 6 tema (6 tam gecmis), 3653 gun, 168s
+   olay radari: 6 tema (6 tam gecmis), 3653 gun, 175s
 1.7/5 haber akisi (Alpaca)...
-   haber akisi: 40 yeni baslik, onbellek 9357 varlik-gun
+   haber akisi: 40 yeni baslik, onbellek 9359 varlik-gun
    toplam 73 varlik, 248429 satir
 2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2027-01, sampiyon: ext)
 3/5 guncel tahminler...
@@ -59,4 +58,4 @@
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 366s
+bitti — 381s
