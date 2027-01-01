@@ -31,24 +31,21 @@
   ! BNB: canli kripto yok (tum kaynaklar engelli)
    mirror: 12 varlik | canli: 64 varlik
 1.5/5 olay radari (GDELT)...
+  olay evt_iran: guncel isi alinamadi (ReadTimeout)
+  olay evt_china: guncel isi alinamadi (ReadTimeout)
   olay evt_sanction: guncel isi alinamadi (HTTPError)
-  olay evt_tariff: guncel isi alinamadi (ReadTimeout)
-  olay evt_fed: guncel isi alinamadi (ReadTimeout)
-  olay evt_oil: guncel isi alinamadi (ReadTimeout)
-   olay radari: 6 tema (6 tam gecmis), 3653 gun, 144s
+  olay evt_tariff: guncel isi alinamadi (HTTPError)
+  olay evt_oil: guncel isi alinamadi (HTTPError)
+   olay radari: 6 tema (6 tam gecmis), 3653 gun, 168s
 1.7/5 haber akisi (Alpaca)...
-   haber akisi: 42 yeni baslik, onbellek 9357 varlik-gun
-   toplam 73 varlik, 248372 satir
-2/5 AYLIK dogrulama: sampiyon/rakip A/B testi...
-   base: ort.AUC=0.4945  isabet=0.5146  taban(hep-cogunluk)=0.5489  KENAR=-0.0343  guvenli-isabet=0.5287  yukari-payi=70%  (24 ozellik, hedef y)
-   ext: ort.AUC=0.5096  isabet=0.5232  taban(hep-cogunluk)=0.5489  KENAR=-0.0257  guvenli-isabet=0.5398  yukari-payi=68%  (54 ozellik, hedef y)
-   rel: ort.AUC=0.5105  isabet=0.5173  taban(hep-cogunluk)=0.5001  KENAR=+0.0172  guvenli-isabet=0.5282  yukari-payi=49%  (54 ozellik, hedef y_rel)
-   SAMPIYON: ext   |   goreli secici: pasif (kenar +0.017, AUC 0.511)
+   haber akisi: 40 yeni baslik, onbellek 9357 varlik-gun
+   toplam 73 varlik, 248429 satir
+2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2027-01, sampiyon: ext)
 3/5 guncel tahminler...
 4/5 tahmin defteri...
    bekci ASKI: ['AUDUSD', 'DAX', 'FTSE', 'MCHI', 'XLC', 'XLP', 'XLRE', 'XU100']
    bekci SOGUMA: ['META']
-   defter: 6514 tahmin, 6170 cozuldu, gercek isabet 52.8%
+   defter: 6515 tahmin, 6174 cozuldu, gercek isabet 52.8%
 4.5/5 temettu radari...
    temettu radari: 18 varlik
 4.55/5 bilanco takvimi...
@@ -62,4 +59,4 @@
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 588s
+bitti — 366s
