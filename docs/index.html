@@ -91,7 +91,7 @@ svg { width:100%; height:auto; display:block }
 <div class="head">
   <div>
     <h1><span class="gf">Graph</span>Finance <span style="font-weight:400;color:var(--muted);font-size:15px">· 5 günlük yön tahmini</span></h1>
-    <div class="sub">Üretim: 1 Ocak 2027 · Model: LightGBM (havuzlanmış) · Doğrulama: aylık yeniden eğitimli walk-forward, 2019-01-01 → 2027-01-01</div>
+    <div class="sub">Üretim: 2 Ocak 2027 · Model: LightGBM (havuzlanmış) · Doğrulama: aylık yeniden eğitimli walk-forward, 2019-01-01 → 2027-01-01</div>
   </div>
 </div>
 
@@ -101,10 +101,10 @@ svg { width:100%; height:auto; display:block }
   <div class="card tile"><div class="tl">Out-of-sample tahmin</div><div class="tv">146,687</div><div class="td">2019-01-01 → 2027-01-01, 73 varlık</div></div>
   <div class="card tile"><div class="tl">Yüksek güvenli çağrı isabeti</div><div class="tv">54,0%</div><div class="td">77,595 çağrı (güven &gt; %55)</div></div>
   <div class="card tile"><div class="tl">Kanıtlanmış kenarlı varlık</div><div class="tv">7 / 73</div><div class="td">USD/TRY &amp; XRP &amp; Lityum ETF (LIT)</div></div>
-  <div class="card tile"><div class="tl">Canlı defter isabeti</div><div class="tv">52,8%</div><div class="td">6174 çözülmüş tahmin · "hep yukarı" deseydik 46,3% → gerçek kenar <b style="color:var(--good-text)">+6,6%</b></div></div>
+  <div class="card tile"><div class="tl">Canlı defter isabeti</div><div class="tv">52,9%</div><div class="td">6178 çözülmüş tahmin · "hep yukarı" deseydik 46,2% → gerçek kenar <b style="color:var(--good-text)">+6,6%</b></div></div>
 </div>
 
-<div class="card" style="margin-bottom:18px"><h2>Bugünün yorumu</h2><div class="road" style="margin-top:6px">Piyasa rejimi nötr: VIX yıllık aralığının ortasında. Günün öne çıkan sinyali: USD/TRY yukarı (83,6% güven) — modeli iten etkenler: RSI (aşırı alım/satım) ↑ · 21 günlük oynaklık ↑ · 52 haftalık zirveye uzaklık ↑. Günün öne çıkan sinyali: Doğalgaz (Henry Hub) yukarı (59,0% güven) — modeli iten etkenler: 20g ortalamaya uzaklık ↑ · 10 günlük momentum ↑ · 5 günlük momentum ↑. Sıkışma tespiti: AUD/USD, USD/CHF, USD/JPY, Brent Petrol — oynaklık 3 aylık ortalamanın çok altında; istatistiksel olarak yakında sert hareket olasılığı artar (yönünü söylemez).</div></div>
+<div class="card" style="margin-bottom:18px"><h2>Bugünün yorumu</h2><div class="road" style="margin-top:6px">Piyasa rejimi nötr: VIX yıllık aralığının ortasında. Günün öne çıkan sinyali: USD/TRY yukarı (82,6% güven) — modeli iten etkenler: RSI (aşırı alım/satım) ↑ · 21 günlük oynaklık ↑ · 52 haftalık zirveye uzaklık ↑. Günün öne çıkan sinyali: Doğalgaz (Henry Hub) yukarı (59,0% güven) — modeli iten etkenler: 20g ortalamaya uzaklık ↑ · 10 günlük momentum ↑ · 5 günlük momentum ↑. Sıkışma tespiti: USD/JPY, USD/CHF, AUD/USD, Brent Petrol — oynaklık 3 aylık ortalamanın çok altında; istatistiksel olarak yakında sert hareket olasılığı artar (yönünü söylemez).</div></div>
 <div class="card" style="margin-bottom:18px">
   <h2>Modelin gerçek kenarı <span style="font-weight:400;color:var(--muted);font-size:12px">(aylık A/B, out-of-sample 2019→)</span></h2>
   <div class="sub" style="margin:4px 0 8px">18 günlük otopsinin dersi: isabet tek başına yanıltır, çünkü model çoğunlukla "yukarı" der ve piyasa çoğu hafta yükselir. Asıl ölçü: <b>isabet − "hep çoğunluk sınıfı" tabanı</b>. Göreli hedef modelde taban %50'dir; o model her gün varlıkların yarısını seçmek zorundadır.</div>
@@ -116,7 +116,7 @@ svg { width:100%; height:auto; display:block }
   <div style="display:flex;align-items:baseline;gap:14px;margin:6px 0 2px">
     <span style="font-size:34px;font-weight:650">$100.870</span>
     <span style="font-size:15px;font-weight:600;color:var(--good-text)">+$870 (+0,9%)</span>
-    <span class="sub">başlangıç: $100.000 · 2027-01-01</span>
+    <span class="sub">başlangıç: $100.000 · 2027-01-02</span>
   </div>
   <div class="sub" style="margin-top:8px">Şu an açık pozisyon yok — sistem sinyal bekliyor.</div>
   <div class="sub" style="margin-top:8px">Kurallar: kenarlı + güven ≥ %65 yukarı sinyalleri (+ göreli seçici ≥ %55 aktifse) · riskten kaçış rejiminde sadece savunma · MCHI/EWG/EWU/EWQ/EWY alım dışı · maks 5 pozisyon, nakit sınırı · her koşuda gözden geçirme: 5 gün doldu / %4 zarar durdur / sinyal &lt;%45 tersine döndü / kötü haber / %6 kâr al → sat · %10 düşüşte tam durdurma. Gerçek para değildir; sistemin canlı sınavıdır.</div>
@@ -141,12 +141,12 @@ svg { width:100%; height:auto; display:block }
     <tbody><tr>
 <td><span class="aname">USD/TRY</span> <span class="acls">Döviz</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: RSI (aşırı alım/satım) ↑ · 21 günlük oynaklık ↑ · 52 haftalık zirveye uzaklık ↑">▲ YUKARI</span></td>
-<td class="num"><strong>83,6%</strong> <span class="chip proven" data-tip="Güven ≥ %65 ve kanıtlı kenar: paper alım eşiğini geçer">GÜÇLÜ</span></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">56,8%</span></td>
-<td class="num">51,84</td>
-<td class="num muted2">51,64 – 52,04</td>
+<td class="num"><strong>82,6%</strong> <span class="chip proven" data-tip="Güven ≥ %65 ve kanıtlı kenar: paper alım eşiğini geçer">GÜÇLÜ</span></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">59,0%</span></td>
+<td class="num">51,79</td>
+<td class="num muted2">51,59 – 51,99</td>
 <td><span class="chip proven" data-tip="Out-of-sample: AUC 0,678, isabet 71,2% (taban 76,7%)">Kanıtlanmış kenar</span></td>
-<td class="num muted2">01.01.2027 </td>
+<td class="num muted2">31.12.2026 </td>
 </tr><tr>
 <td><span class="aname">Nasdaq 100 ETF</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: S&P 500 ile korelasyon ↑ · petrol ivmesi ↑ · Fed haber ısısı ↑">▲ YUKARI</span></td>
@@ -173,7 +173,7 @@ svg { width:100%; height:auto; display:block }
 <td class="num">0,9336</td>
 <td class="num muted2">0,9248 – 0,9425</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,501, isabet 50,9% (taban 50,8%)">Kenar yok</span></td>
-<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 8 gün geride — canlı veri hattı kurulunca güncellenecek">8 gün eski</span></td>
+<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 9 gün geride — canlı veri hattı kurulunca güncellenecek">9 gün eski</span></td>
 </tr><tr>
 <td><span class="aname">S&P 500 ETF</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: S&P 500 ile korelasyon ↑ · petrol ivmesi ↑ · Fed haber ısısı ↑">▲ YUKARI</span></td>
@@ -191,7 +191,7 @@ svg { width:100%; height:auto; display:block }
 <td class="num">161,83</td>
 <td class="num muted2">160,81 – 162,86</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,496, isabet 52,7% (taban 57,6%)">Kenar yok</span></td>
-<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 8 gün geride — canlı veri hattı kurulunca güncellenecek">8 gün eski</span></td>
+<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 9 gün geride — canlı veri hattı kurulunca güncellenecek">9 gün eski</span></td>
 </tr><tr>
 <td><span class="aname">GBP/USD</span> <span class="acls">Döviz</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: VIX 5 günlük değişim ↑ · Fed haber ısısı ↑ · 60g bandındaki konum ↑">▲ YUKARI</span></td>
@@ -200,7 +200,7 @@ svg { width:100%; height:auto; display:block }
 <td class="num">0,7812</td>
 <td class="num muted2">0,7741 – 0,7884</td>
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,482, isabet 49,6% (taban 50,6%)">Kenar yok</span></td>
-<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 8 gün geride — canlı veri hattı kurulunca güncellenecek">8 gün eski</span></td>
+<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 9 gün geride — canlı veri hattı kurulunca güncellenecek">9 gün eski</span></td>
 </tr><tr>
 <td><span class="aname">Teknoloji ETF (XLK)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: S&P 500 ile korelasyon ↑ · petrol ivmesi ↑ · Fed haber ısısı ↑">▲ YUKARI</span></td>
@@ -218,7 +218,7 @@ svg { width:100%; height:auto; display:block }
 <td class="num">6,6785</td>
 <td class="num muted2">6,6503 – 6,7068</td>
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,529, isabet 51,3% (taban 52,0%)">Zayıf sinyal</span></td>
-<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 8 gün geride — canlı veri hattı kurulunca güncellenecek">8 gün eski</span></td>
+<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 9 gün geride — canlı veri hattı kurulunca güncellenecek">9 gün eski</span></td>
 </tr><tr>
 <td><span class="aname">FTSE 100</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: petrol ivmesi ↑ · Fed haber ısısı ↑ · BTC aylık momentumu ↓">▲ YUKARI</span></td>
@@ -337,6 +337,15 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,485, isabet 51,2% (taban 56,6%)">Kenar yok</span></td>
 <td class="num muted2">31.12.2026 </td>
 </tr><tr>
+<td><span class="aname">Solana</span> <span class="acls">Kripto</span></td>
+<td><span class="dir up" data-tip="Modeli iten etkenler: kuyruk riski (basıklık) ↑ · ay (mevsimsellik) ↑ · petrol ivmesi ↑">▲ YUKARI</span></td>
+<td class="num"><strong>53,2%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">59,2%</span></td>
+<td class="num">$57,70</td>
+<td class="num muted2">$53,97 – $61,68</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,511, isabet 49,7% (taban 51,7%)">Zayıf sinyal</span></td>
+<td class="num muted2">02.01.2027 </td>
+</tr><tr>
 <td><span class="aname">Şebeke ETF (GRID)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: petrol ivmesi ↑ · Fed haber ısısı ↑ · S&P 500 ile korelasyon ↑">▲ YUKARI</span></td>
 <td class="num"><strong>53,1%</strong></td>
@@ -354,15 +363,6 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">₺394,30 – ₺441,01</td>
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,516, isabet 53,1% (taban 57,0%)">Zayıf sinyal</span></td>
 <td class="num muted2">31.12.2026 </td>
-</tr><tr>
-<td><span class="aname">Solana</span> <span class="acls">Kripto</span></td>
-<td><span class="dir up" data-tip="Modeli iten etkenler: ay (mevsimsellik) ↑ · kuyruk riski (basıklık) ↑ · petrol ivmesi ↑">▲ YUKARI</span></td>
-<td class="num"><strong>52,9%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">57,3%</span></td>
-<td class="num">$59,19</td>
-<td class="num muted2">$55,46 – $63,17</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,511, isabet 49,7% (taban 51,7%)">Zayıf sinyal</span></td>
-<td class="num muted2">01.01.2027 </td>
 </tr><tr>
 <td><span class="aname">Realty Income</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: petrol ivmesi ↑ · BTC aylık momentumu ↓ · Fed haber ısısı ↑">▼ AŞAĞI</span></td>
@@ -434,7 +434,7 @@ svg { width:100%; height:auto; display:block }
 <td class="num">0,8621</td>
 <td class="num muted2">0,8512 – 0,8731</td>
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,525, isabet 52,3% (taban 50,4%)">Zayıf sinyal</span></td>
-<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 8 gün geride — canlı veri hattı kurulunca güncellenecek">8 gün eski</span></td>
+<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 9 gün geride — canlı veri hattı kurulunca güncellenecek">9 gün eski</span></td>
 </tr><tr>
 <td><span class="aname">Broadcom</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: petrol ivmesi ↑ · BTC aylık momentumu ↓ · Fed haber ısısı ↑">▲ YUKARI</span></td>
@@ -463,19 +463,19 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,523, isabet 52,1% (taban 53,7%)">Zayıf sinyal</span></td>
 <td class="num muted2">31.12.2026 </td>
 </tr><tr>
-<td><span class="aname">XRP</span> <span class="acls">Kripto</span></td>
+<td><span class="aname">Ethereum</span> <span class="acls">Kripto</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: ay (mevsimsellik) ↑ · kripto sınıfı ↓ · petrol ivmesi ↑">▼ AŞAĞI</span></td>
 <td class="num"><strong>52,2%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">56,9%</span></td>
-<td class="num">$0,7358</td>
-<td class="num muted2">$0,6846 – $0,7909</td>
-<td><span class="chip proven" data-tip="Out-of-sample: AUC 0,541, isabet 52,3% (taban 53,3%)">Kanıtlanmış kenar</span></td>
-<td class="num muted2">01.01.2027 </td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">60,2%</span></td>
+<td class="num">$1.541</td>
+<td class="num muted2">$1.415 – $1.678</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,512, isabet 51,5% (taban 52,2%)">Zayıf sinyal</span></td>
+<td class="num muted2">02.01.2027 </td>
 </tr><tr>
 <td><span class="aname">G. Kore ETF (EWY)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up" data-tip="Modeli iten etkenler: petrol ivmesi ↑ · Fed haber ısısı ↑ · kısa/uzun oynaklık oranı ↓">▲ YUKARI</span></td>
 <td class="num"><strong>52,1%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">53,8%</span></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:inherit">53,7%</span></td>
 <td class="num">$123,33</td>
 <td class="num muted2">$108,99 – $139,56</td>
 <td><span class="chip proven" data-tip="Out-of-sample: AUC 0,537, isabet 52,8% (taban 53,7%)">Kanıtlanmış kenar</span></td>
@@ -562,15 +562,6 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
 <td class="num muted2">31.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Bitcoin</span> <span class="acls">Kripto</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: ay (mevsimsellik) ↑ · kripto sınıfı ↓ · petrol ivmesi ↑">▼ AŞAĞI</span></td>
-<td class="num"><strong>51,6%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">59,4%</span></td>
-<td class="num">$47.633</td>
-<td class="num muted2">$43.948 – $51.627</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,514, isabet 51,9% (taban 52,7%)">Zayıf sinyal</span></td>
-<td class="num muted2">01.01.2027 </td>
-</tr><tr>
 <td><span class="aname">Tesla</span> <span class="acls">Hisse</span></td>
 <td><span class="dir up mut" data-tip="Modeli iten etkenler: petrol ivmesi ↑ · Fed haber ısısı ↑ · BTC aylık momentumu ↓">▲ YUKARI</span></td>
 <td class="num"><strong>51,5%</strong></td>
@@ -587,7 +578,7 @@ svg { width:100%; height:auto; display:block }
 <td class="num">1,5326</td>
 <td class="num muted2">1,5083 – 1,5573</td>
 <td><span class="chip stale" data-tip="Canlı sicili çöktüğü için sinyal setinden geçici çıkarıldı — aylık doğrulamada yeniden değerlendirilecek">Canlı askıda</span></td>
-<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 8 gün geride — canlı veri hattı kurulunca güncellenecek">8 gün eski</span></td>
+<td class="num muted2">24.12.2026 <span class="chip stale" data-tip="Bu varlığın verisi 9 gün geride — canlı veri hattı kurulunca güncellenecek">9 gün eski</span></td>
 </tr><tr>
 <td><span class="aname">Utilities ETF (XLU)</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn mut" data-tip="Modeli iten etkenler: petrol ivmesi ↑ · Fed haber ısısı ↑ · BTC aylık momentumu ↓">▼ AŞAĞI</span></td>
@@ -688,6 +679,15 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip none" data-tip="Out-of-sample: AUC 0,503, isabet 52,5% (taban 56,4%)">Kenar yok</span></td>
 <td class="num muted2">31.12.2026 </td>
 </tr><tr>
+<td><span class="aname">Bitcoin</span> <span class="acls">Kripto</span></td>
+<td><span class="dir dn" data-tip="Modeli iten etkenler: ay (mevsimsellik) ↑ · kripto sınıfı ↓ · petrol ivmesi ↑">▼ AŞAĞI</span></td>
+<td class="num"><strong>50,9%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">61,2%</span></td>
+<td class="num">$46.922</td>
+<td class="num muted2">$43.252 – $50.905</td>
+<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,514, isabet 51,9% (taban 52,7%)">Zayıf sinyal</span></td>
+<td class="num muted2">02.01.2027 </td>
+</tr><tr>
 <td><span class="aname">Tüpraş</span> <span class="acls">Hisse</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: dünkü getiri ↓ · BTC aylık momentumu ↓ · petrol ivmesi ↑">▼ AŞAĞI</span></td>
 <td class="num"><strong>50,8%</strong></td>
@@ -742,15 +742,6 @@ svg { width:100%; height:auto; display:block }
 <td><span class="chip weak" data-tip="Out-of-sample: AUC 0,519, isabet 54,4% (taban 57,6%)">Zayıf sinyal</span></td>
 <td class="num muted2">31.12.2026 </td>
 </tr><tr>
-<td><span class="aname">Ethereum</span> <span class="acls">Kripto</span></td>
-<td><span class="dir dn" data-tip="Modeli iten etkenler: ay (mevsimsellik) ↑ · kripto sınıfı ↓ · 3 aylık momentum ↑">▼ AŞAĞI</span></td>
-<td class="num"><strong>50,6%</strong></td>
-<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">58,0%</span></td>
-<td class="num">$1.566</td>
-<td class="num muted2">$1.440 – $1.702</td>
-<td><span class="chip weak" data-tip="Out-of-sample: AUC 0,512, isabet 51,5% (taban 52,2%)">Zayıf sinyal</span></td>
-<td class="num muted2">01.01.2027 </td>
-</tr><tr>
 <td><span class="aname">Brent Petrol</span> <span class="acls">Emtia</span></td>
 <td><span class="dir dn" data-tip="Modeli iten etkenler: ay (mevsimsellik) ↓ · S&P 500 ile korelasyon ↓ · 3 aylık momentum ↑">▼ AŞAĞI</span></td>
 <td class="num"><strong>50,3%</strong></td>
@@ -795,6 +786,15 @@ svg { width:100%; height:auto; display:block }
 <td class="num muted2">$24,97 – $25,90</td>
 <td><span class="chip proven" data-tip="Out-of-sample: AUC 0,530, isabet 52,3% (taban 54,4%)">Kanıtlanmış kenar</span></td>
 <td class="num muted2">31.12.2026 </td>
+</tr><tr>
+<td><span class="aname">XRP</span> <span class="acls">Kripto</span></td>
+<td><span class="dir up" data-tip="Modeli iten etkenler: kripto sınıfı ↓ · ay (mevsimsellik) ↑ · petrol ivmesi ↑">▲ YUKARI</span></td>
+<td class="num"><strong>50,0%</strong></td>
+<td class="num" data-tip="Sınıfının medyanını geçme olasılığı (göreli model)"><span style="color:var(--good-text)">57,1%</span></td>
+<td class="num">$0,7176</td>
+<td class="num muted2">$0,6672 – $0,7718</td>
+<td><span class="chip proven" data-tip="Out-of-sample: AUC 0,541, isabet 52,3% (taban 53,3%)">Kanıtlanmış kenar</span></td>
+<td class="num muted2">02.01.2027 </td>
 </tr></tbody>
   </table></div>
 </div>
@@ -897,13 +897,13 @@ svg { width:100%; height:auto; display:block }
 <div class="card" style="margin-bottom:18px">
   <h2>Haber akışı <span style="font-weight:400;color:var(--muted);font-size:12px">(son 24 saat · Alpaca/Benzinga · sembol bazlı)</span></h2>
   <div class="sub" style="margin-bottom:6px">Duygu skoru finans sözlüğüyle hesaplanır (hafif model; FinBERT v9 adayı). Haber yoğunluğu ve duygusu modele özellik olarak da girer — A/B karar verir. Belirgin olumsuz akışta o gün alım yapılmaz.</div>
-  <div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Tesla</span> <span class="muted2">6 haber</span> <span class="chip proven">olumlu</span><div class="sub" style="margin-top:3px">• <a href="https://htsyndication.com/mint/article/spacexsi-launches-grok-5-beta%3A-elon-musk-claims-ai-model-beats-claude-opus-5.6-in-tesla-and-spacex-engineering-tests/107586237" target="_blank" rel="noopener" style="color:inherit">SpaceXSI Launches Grok 5 Beta AI Model</a></div><div class="sub" style="margin-top:3px">• <a href="https://teslant.com/en/news/eu-home-charger-rule-iso-15118-20-starts-1-january-2027-no-certificate-installers-stop-tesla-wall-connector-4-2026-12" target="_blank" rel="noopener" style="color:inherit">Tesla 'Wall Connector 4' Appears in FCC Database</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Apple</span> <span class="muted2">3 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever" target="_blank" rel="noopener" style="color:inherit">Apple Reportedly Agrees to Higher DRAM Costs Amid AI Infrastructure Competition</a></div><div class="sub" style="margin-top:3px">• <a href="https://htsyndication.com/hindustan-delhi/article/iphone-%E0%A4%AF%E0%A5%82%E0%A4%9C%E0%A4%B0%E0%A5%8D%E0%A4%B8-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A5%80-%E0%A4%96%E0%A4%AC%E0%A4%B0--ios-18-%E0%A4%85%E0%A4%AA%E0%A4%A1%E0%A5%87%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%AC%E0%A4%BE%E0%A4%A6-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8-%E0%A4%B9%E0%A5%81%E0%A4%88-%E0%A4%A4%E0%A5%8B-apple-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A5%80-%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A5%8D%E0%A4%A4-%E0%A4%B0%E0%A4%BF%E0%A4%AA%E0%A5%87%E0%A4%AF%E0%A4%B0-/107566669" target="_blank" rel="noopener" style="color:inherit">Apple to Offer Free Repairs for iOS 18 Green Screen Issues</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Amazon</span> <span class="muted2">3 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://htsyndication.com/hindustan-delhi/article/amazon-flipkart-%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A5%87-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%B6%E0%A5%89%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97--%E0%A4%A8%E0%A4%8F-%E0%A4%B8%E0%A4%BE%E0%A4%B2-%E0%A4%B8%E0%A5%87-%E0%A4%AC%E0%A4%A6%E0%A4%B2-%E0%A4%97%E0%A4%8F-%E0%A4%AF%E0%A5%87-5-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%2C-%E0%A4%85%E0%A4%AC-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A4%BE%E0%A4%AE-%E0%A4%AA%E0%A4%B0-%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82-%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A4%BE-%E0%A4%A7%E0%A5%8B%E0%A4%96%E0%A4%BE/107586979" target="_blank" rel="noopener" style="color:inherit">New E-commerce Consumer Protection Rules Take Effect in India</a></div><div class="sub" style="margin-top:3px">• <a href="https://www.moomoo.com/stock/AMZN-US?from=share&stockId=201277&a0v5la7bquf89=e95fb8733fb82b991zyvhe00m00b58mr&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5=" target="_blank" rel="noopener" style="color:inherit">AWS to Increase Pricing for Reserved Nvidia B200 Capacity</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Meta</span> <span class="muted2">3 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://www.marketscreener.com/quote/stock/META-PLATFORMS-INC-10547141/news/Meta-Google-TikTok-Lose-Bid-to-Block-California-s-Child-Social-Media-Law-55033555/?utm_medium=RSS&utm_source=googlenews&utm_content=20261231" target="_blank" rel="noopener" style="color:inherit">Federal Judge Denies Meta's Bid to Block California Child Safety Law</a></div><div class="sub" style="margin-top:3px">• <a href="https://www.marketscreener.com/news/meta-platforms-insider-sold-shares-worth-1-063-979-according-to-a-recent-sec-filing-ce7959d9d88ef72d" target="_blank" rel="noopener" style="color:inherit">Meta Platforms Insider Executes Stock Sale</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Microsoft</span> <span class="muted2">3 haber</span> <span class="chip stale">olumsuz</span><div class="sub" style="margin-top:3px">• <a href="https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623" target="_blank" rel="noopener" style="color:inherit">Microsoft AI Chief Outlines 2027 Technology Predictions</a></div><div class="sub" style="margin-top:3px">• <a href="https://www.globenewswire.com/news-release/2026/12/31/3428931/0/en/nexustek-earns-microsoft-secure-ai-productivity-advanced-specialization.html" target="_blank" rel="noopener" style="color:inherit">NexusTek Achieves Microsoft Secure AI Productivity Specialization</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Nvidia</span> <span class="muted2">3 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://www.marketscreener.com/news/nvidia-backed-starcloud-gets-us-fcc-approval-for-orbital-data-centers-ce7959d9da81f027" target="_blank" rel="noopener" style="color:inherit">Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers</a></div><div class="sub" style="margin-top:3px">• <a href="https://www.reflector.com/news/national/nvda-class-action-notice-bragar-eagel-squire-p-c-announces-the-filing-of-a-class/article_7f087750-34ae-5d51-8656-f7fcd0d46561.html" target="_blank" rel="noopener" style="color:inherit">Securities Class Action Lawsuit Filed Against NVIDIA Corporation</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">GE Vernova</span> <span class="muted2">1 haber</span> <span class="chip proven">olumlu</span><div class="sub" style="margin-top:3px">• <a href="https://www.globenewswire.com/news-release/2026/12/30/3428381/0/sk/turbulentnos%C5%A5-trhu-premie%C5%88ame-na-pr%C3%ADle%C5%BEitosti.html" target="_blank" rel="noopener" style="color:inherit">GEVORKYAN, a.s. Launches Share Buyback Program</a></div></div>
+  <div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Amazon</span> <span class="muted2">2 haber</span> <span class="chip none">nötr</span><div class="sub" style="margin-top:3px">• <a href="https://www.moomoo.com/news/post/1008997102/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase" target="_blank" rel="noopener" style="color:inherit">ARK Invest Reduces Holdings in Amazon</a></div><div class="sub" style="margin-top:3px">• <a href="https://htsyndication.com/hindustan-delhi/article/amazon-flipkart-%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A5%87-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%B6%E0%A5%89%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97--%E0%A4%A8%E0%A4%8F-%E0%A4%B8%E0%A4%BE%E0%A4%B2-%E0%A4%B8%E0%A5%87-%E0%A4%AC%E0%A4%A6%E0%A4%B2-%E0%A4%97%E0%A4%8F-%E0%A4%AF%E0%A5%87-5-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%2C-%E0%A4%85%E0%A4%AC-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A4%BE%E0%A4%AE-%E0%A4%AA%E0%A4%B0-%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82-%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A4%BE-%E0%A4%A7%E0%A5%8B%E0%A4%96%E0%A4%BE/107586979" target="_blank" rel="noopener" style="color:inherit">New E-commerce Consumer Protection Rules Take Effect in India</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Microsoft</span> <span class="muted2">2 haber</span> <span class="chip stale">olumsuz</span><div class="sub" style="margin-top:3px">• <a href="https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623" target="_blank" rel="noopener" style="color:inherit">Microsoft AI Chief Outlines 2027 Technology Predictions</a></div><div class="sub" style="margin-top:3px">• <a href="https://www.globenewswire.com/news-release/2026/12/31/3428931/0/en/nexustek-earns-microsoft-secure-ai-productivity-advanced-specialization.html" target="_blank" rel="noopener" style="color:inherit">NexusTek Achieves Microsoft Secure AI Productivity Specialization</a></div></div><div style="padding:8px 0;border-bottom:1px solid var(--grid)"><span class="aname">Tesla</span> <span class="muted2">2 haber</span> <span class="chip proven">olumlu</span><div class="sub" style="margin-top:3px">• <a href="https://www.moomoo.com/news/post/1009003511/tesla-s-optimus-gen-3-is-finally-here-why-it" target="_blank" rel="noopener" style="color:inherit">Tesla Unveils Optimus Gen 3 Humanoid Robot Videos</a></div><div class="sub" style="margin-top:3px">• <a href="https://htsyndication.com/mint/article/spacexsi-launches-grok-5-beta%3A-elon-musk-claims-ai-model-beats-claude-opus-5.6-in-tesla-and-spacex-engineering-tests/107586237" target="_blank" rel="noopener" style="color:inherit">SpaceXSI Launches Grok 5 Beta AI Model</a></div></div>
 </div>
 
 <div class="grid2"><div class="card">
   <h2>Olay radarı <span style="font-weight:400;color:var(--muted);font-size:12px">(küresel haber ısısı, bugün)</span></h2>
   <div class="sub" style="margin-bottom:8px">GDELT küresel haber akışında temanın son 90 güne göre yoğunluğu. Isı, modele özellik olarak da girer — sinyal üretip üretmediğine A/B testi karar verir.</div>
-  <div class="imp-row"><span class="lbl2" style="flex:0 0 230px">Tarife / ticaret savaşı</span><div class="imp-track"><div class="imp-fill" style="width:71%;background:var(--neg)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">🔥 sıcak (z 1,7)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">İran / Orta Doğu gerilimi</span><div class="imp-track"><div class="imp-fill" style="width:64%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">ılık (z 1,1)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">OPEC / petrol arzı</span><div class="imp-track"><div class="imp-fill" style="width:54%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">sakin (z 0,3)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">Çin ambargo / ihracat kısıtı</span><div class="imp-track"><div class="imp-fill" style="width:53%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">sakin (z 0,2)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">Fed / faiz</span><div class="imp-track"><div class="imp-fill" style="width:53%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">sakin (z 0,2)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">ABD/AB yaptırımları</span><div class="imp-track"><div class="imp-fill" style="width:50%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">sakin (z 0,0)</span></div>
+  <div class="imp-row"><span class="lbl2" style="flex:0 0 230px">Tarife / ticaret savaşı</span><div class="imp-track"><div class="imp-fill" style="width:70%;background:var(--neg)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">🔥 sıcak (z 1,6)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">İran / Orta Doğu gerilimi</span><div class="imp-track"><div class="imp-fill" style="width:64%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">ılık (z 1,1)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">OPEC / petrol arzı</span><div class="imp-track"><div class="imp-fill" style="width:57%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">ılık (z 0,6)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">ABD/AB yaptırımları</span><div class="imp-track"><div class="imp-fill" style="width:56%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">sakin (z 0,5)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">Çin ambargo / ihracat kısıtı</span><div class="imp-track"><div class="imp-fill" style="width:53%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">sakin (z 0,2)</span></div><div class="imp-row"><span class="lbl2" style="flex:0 0 230px">Fed / faiz</span><div class="imp-track"><div class="imp-fill" style="width:53%;background:var(--acc)"></div></div><span class="val2" style="font-size:12px;min-width:90px;text-align:right">sakin (z 0,2)</span></div>
 </div><div class="card">
   <h2>Olay kitabı <span style="font-weight:400;color:var(--muted);font-size:12px">(geçmişte ne oldu — kendi verimizden)</span></h2>
   <div class="sub" style="margin-bottom:6px">Örnek tarihsel olayların ardından 5 günlük ortalama hareket. Az sayıda olay (n) — istatistik değil, hafıza. Yatırım tavsiyesi değildir.</div>

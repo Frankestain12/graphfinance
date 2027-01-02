@@ -31,33 +31,31 @@
   ! BNB: canli kripto yok (tum kaynaklar engelli)
    mirror: 12 varlik | canli: 64 varlik
 1.5/5 olay radari (GDELT)...
-  olay evt_iran: guncel isi alinamadi (HTTPError)
-  olay evt_china: guncel isi alinamadi (ReadTimeout)
-  olay evt_sanction: guncel isi alinamadi (ReadTimeout)
+  olay evt_iran: guncel isi alinamadi (ReadTimeout)
+  olay evt_china: guncel isi alinamadi (HTTPError)
   olay evt_tariff: guncel isi alinamadi (HTTPError)
   olay evt_fed: guncel isi alinamadi (HTTPError)
-  olay evt_oil: guncel isi alinamadi (HTTPError)
-   olay radari: 6 tema (6 tam gecmis), 3653 gun, 172s
+   olay radari: 6 tema (6 tam gecmis), 3654 gun, 157s
 1.7/5 haber akisi (Alpaca)...
-   haber akisi: 37 yeni baslik, onbellek 9359 varlik-gun
-   toplam 73 varlik, 248429 satir
+   haber akisi: 39 yeni baslik, onbellek 9361 varlik-gun
+   toplam 73 varlik, 248432 satir
 2/5 gunluk mod: kayitli model kullaniliyor (dogrulama: 2027-01, sampiyon: ext)
 3/5 guncel tahminler...
 4/5 tahmin defteri...
    bekci ASKI: ['AUDUSD', 'DAX', 'FTSE', 'MCHI', 'XLC', 'XLP', 'XLRE', 'XU100']
    bekci SOGUMA: ['META']
-   defter: 6515 tahmin, 6174 cozuldu, gercek isabet 52.8%
+   defter: 6519 tahmin, 6178 cozuldu, gercek isabet 52.9%
 4.5/5 temettu radari...
    temettu radari: 18 varlik
 4.55/5 bilanco takvimi...
-  bilanco 2027-01-01: ReadTimeout
   bilanco 2027-01-02: ReadTimeout
   bilanco 2027-01-03: ReadTimeout
   bilanco 2027-01-04: ReadTimeout
   bilanco 2027-01-05: ReadTimeout
+  bilanco 2027-01-06: ReadTimeout
 4.6/5 paper trading...
    paper: hesap $100,870 | 0 pozisyon | 0 emir
 4.7/5 balina takibi...
    balina takibi: 6 fon
 5/5 pano...
-bitti — 386s
+bitti — 354s
